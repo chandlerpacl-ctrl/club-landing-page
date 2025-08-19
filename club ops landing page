@@ -1,0 +1,96 @@
+export default function LandingPage() {
+  return (
+    <div className="font-sans text-gray-800">
+      {/* Hero Section */}
+      <section className="bg-[url('https://images.unsplash.com/photo-1584467735815-f9a4a9efb8da?ixlib=rb-4.0.3&q=80&w=1920')] bg-cover bg-center text-white py-32 px-6 text-center">
+        <h1 className="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">
+          Run Your Club Smarter, Not Harder
+        </h1>
+        <p className="text-lg md:text-2xl mb-8 max-w-2xl mx-auto drop-shadow">
+          Streamline your operations, boost staff performance, and keep members happy — all in 30 days.
+        </p>
+        <a
+          href="https://buy.stripe.com/your-checkout-link"
+          className="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-2xl shadow-lg transition"
+        >
+          👉 Reserve My Spot for $147
+        </a>
+      </section>
+
+      {/* Problem Section */}
+      <section className="bg-gray-100 py-20 px-6 text-center">
+        <h2 className="text-3xl font-bold mb-6">Are You Running Your Club… or Is Your Club Running You?</h2>
+        <ul className="max-w-xl mx-auto space-y-3 text-lg">
+          <li>• Staff aren’t consistent</li>
+          <li>• Members slip through the cracks</li>
+          <li>• Daily tasks eat up your time</li>
+          <li>• Growth feels harder than it should</li>
+        </ul>
+      </section>
+
+      {/* Solution Section */}
+      <section className="bg-white py-20 px-6 text-center">
+        <h2 className="text-3xl font-bold mb-6">The 30-Day Club Operations Tune-Up</h2>
+        <p className="max-w-2xl mx-auto mb-10 text-lg">
+          A focused 1-month program designed to get your operations under control, your staff performing better, and your members happier.
+        </p>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+          <div className="p-6 border rounded-2xl shadow-sm">
+            <p className="font-semibold">✅ Club Operations Audit</p>
+          </div>
+          <div className="p-6 border rounded-2xl shadow-sm">
+            <p className="font-semibold">✅ 1:1 Kickoff Call (60 min)</p>
+          </div>
+          <div className="p-6 border rounded-2xl shadow-sm">
+            <p className="font-semibold">✅ Weekly Check-Ins (Zoom/Email)</p>
+          </div>
+          <div className="p-6 border rounded-2xl shadow-sm">
+            <p className="font-semibold">✅ Final Action Plan for Growth</p>
+          </div>
+        </div>
+      </section>
+
+      {/* About Me Section */}
+      <section className="bg-gray-50 py-20 px-6 flex flex-col md:flex-row items-center gap-10 max-w-5xl mx-auto">
+        <img
+          src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?q=80&w=800"
+          alt="Chandler - Club Operations"
+          className="w-48 h-48 object-cover rounded-full shadow-lg"
+        />
+        <div>
+          <h2 className="text-3xl font-bold mb-4">Who Am I?</h2>
+          <p className="text-lg mb-4">
+            I’m Chandler, Director of Operations at a racquet club. I’ve spent years in the trenches of fitness & customer service — managing staff, keeping members engaged, and fixing broken systems.
+          </p>
+          <p className="text-lg">
+            Now I’m bringing that experience directly to small club and gym owners who want to run smarter, not harder.
+          </p>
+        </div>
+      </section>
+
+      {/* Pricing Section */}
+      <section className="bg-green-500 text-white py-20 px-6 text-center">
+        <h2 className="text-3xl font-bold mb-6">Beta Launch Offer – Limited Spots</h2>
+        <p className="text-lg mb-8">The full program will be $297, but right now I’m offering <strong>3 beta spots for just $147.</strong></p>
+        <a
+          href="https://buy.stripe.com/your-checkout-link"
+          className="bg-white text-green-600 hover:bg-gray-200 font-semibold py-3 px-6 rounded-2xl shadow-lg transition"
+        >
+          👉 Yes, I Want My Club Tune-Up
+        </a>
+      </section>
+
+      {/* Final CTA */}
+      <section className="bg-white py-20 px-6 text-center">
+        <h2 className="text-4xl font-bold mb-6">Your Club Can Run Smoothly — Starting Now</h2>
+        <p className="text-lg mb-8">📅 Reserve your spot today — only 3 available at this beta rate.</p>
+        <a
+          href="https://buy.stripe.com/your-checkout-link"
+          className="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-2xl shadow-lg transition"
+        >
+          👉 Reserve My Spot Now
+        </a>
+      </section>
+    </div>
+  );
+}
